@@ -1,0 +1,26 @@
+{
+  "content_scripts": [
+    {
+      "css": [
+        "content.css"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "matches": [
+        "https://www.youtube.com/*"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "description": "On YouTube: capture the best parts of songs into playlists. Save playlists locally, export/import .json, share by link or code. Segments stay grouped inside their song folder.",
+  "host_permissions": [
+    "https://www.youtube.com/*"
+  ],
+  "manifest_version": 3,
+  "name": "Playhook \u2014 Best Parts Only",
+  "permissions": [
+    "storage"
+  ],
+  "version": "0.6.0"
+}
